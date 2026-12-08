@@ -41,6 +41,19 @@
 
 ![USB конектори](docs/usb-connectors.png)
 
+### Структура
+
+```
+USB3/
+├── docs/                 # референтни изображения (външни)
+│   ├── usb-3.2-names.png
+│   └── usb-connectors.png
+├── README.md
+├── LICENSE
+├── CLAUDE.md
+└── .gitignore
+```
+
 ### Лиценз
 
 Текстът в репото е под [MIT лиценз](LICENSE). Изображенията в `docs/` са от външни източници и остават собственост на авторите си.
@@ -74,6 +87,19 @@ Speeds in GB/s are approximate (Gbit/s ÷ 8, rounded). Marketing names follow US
 ### Connectors by version
 
 ![USB connectors](docs/usb-connectors.png)
+
+### Structure
+
+```
+USB3/
+├── docs/                 # reference images (third-party)
+│   ├── usb-3.2-names.png
+│   └── usb-connectors.png
+├── README.md
+├── LICENSE
+├── CLAUDE.md
+└── .gitignore
+```
 
 ### License
 
