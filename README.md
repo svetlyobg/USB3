@@ -21,8 +21,8 @@
 
 | USB версия | Старо име | Скорост | Търговско име | Конектор / кабел |
 |---|---|---|---|---|
-| USB 3.2 Gen 1 | USB 3.0 / USB 3.1 Gen 1 | 5 Gbit/s – 0.6 GB/s | SuperSpeed USB | USB-A, Mini, Micro; USB-B, Mini, Micro; USB-C |
-| USB 3.2 Gen 2 | USB 3.1 Gen 2 | 10 Gbit/s – 1.2 GB/s | SuperSpeed USB 10 Gbps | USB-A, Mini, Micro; USB-B, Mini, Micro; USB-C до 1 m |
+| USB 3.2 Gen 1 | USB 3.0 / USB 3.1 Gen 1 | 5 Gbit/s – 0.6 GB/s | SuperSpeed USB 5Gbps | USB-A, Micro; USB-B, Micro; USB-C |
+| USB 3.2 Gen 2 | USB 3.1 Gen 2 | 10 Gbit/s – 1.2 GB/s | SuperSpeed USB 10 Gbps | USB-A, Micro; USB-B, Micro; USB-C до 1 m |
 | USB 3.2 Gen 2x2 | – | 20 Gbit/s – 2.4 GB/s | SuperSpeed USB 20 Gbps | Сертифициран USB-C |
 | USB4 Gen 2x1 | – | 10 Gbit/s – 1.2 GB/s | | |
 | USB4 Gen 2x2 | – | 20 Gbit/s – 2.4 GB/s | USB4 20 Gbps | Сертифициран USB-C; 0.8 m |
@@ -31,7 +31,7 @@
 | USB4 Gen 4x1 | – | 40 Gbit/s – 4.8 GB/s | | |
 | USB4 Gen 4x2 | – | 80 Gbit/s – 9.6 GB/s | | |
 
-Скоростта в GB/s е приблизителна (Gbit/s ÷ 8, закръглено).
+Скоростта в GB/s е приблизителна (Gbit/s ÷ 8, закръглено). USB 3.x няма Mini конектори; те съществуват само в USB 1.x/2.0 (надписът „Mini-B“ под USB 3.0 в изображението по-долу е неточен).
 
 ### Имена на USB 3.2
 
@@ -55,8 +55,8 @@ A quick reference for USB 3.x and USB4 names, speeds and connectors – what eac
 
 | USB version | Old name | Speed | Marketing name | Connector / cable |
 |---|---|---|---|---|
-| USB 3.2 Gen 1 | USB 3.0 / USB 3.1 Gen 1 | 5 Gbit/s – 0.6 GB/s | SuperSpeed USB | USB-A, Mini, Micro; USB-B, Mini, Micro; USB-C |
-| USB 3.2 Gen 2 | USB 3.1 Gen 2 | 10 Gbit/s – 1.2 GB/s | SuperSpeed USB 10 Gbps | USB-A, Mini, Micro; USB-B, Mini, Micro; USB-C up to 1 m |
+| USB 3.2 Gen 1 | USB 3.0 / USB 3.1 Gen 1 | 5 Gbit/s – 0.6 GB/s | SuperSpeed USB 5Gbps | USB-A, Micro; USB-B, Micro; USB-C |
+| USB 3.2 Gen 2 | USB 3.1 Gen 2 | 10 Gbit/s – 1.2 GB/s | SuperSpeed USB 10 Gbps | USB-A, Micro; USB-B, Micro; USB-C up to 1 m |
 | USB 3.2 Gen 2x2 | – | 20 Gbit/s – 2.4 GB/s | SuperSpeed USB 20 Gbps | Certified USB-C |
 | USB4 Gen 2x1 | – | 10 Gbit/s – 1.2 GB/s | | |
 | USB4 Gen 2x2 | – | 20 Gbit/s – 2.4 GB/s | USB4 20 Gbps | Certified USB-C; 0.8 m |
@@ -65,7 +65,7 @@ A quick reference for USB 3.x and USB4 names, speeds and connectors – what eac
 | USB4 Gen 4x1 | – | 40 Gbit/s – 4.8 GB/s | | |
 | USB4 Gen 4x2 | – | 80 Gbit/s – 9.6 GB/s | | |
 
-Speeds in GB/s are approximate (Gbit/s ÷ 8, rounded).
+Speeds in GB/s are approximate (Gbit/s ÷ 8, rounded). USB 3.x has no Mini connectors; they exist only in USB 1.x/2.0 (the "Mini-B" label under USB 3.0 in the image below is inaccurate).
 
 ### USB 3.2 names
 
